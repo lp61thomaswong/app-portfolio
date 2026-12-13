@@ -556,6 +556,19 @@ header {
 // ─────────────────────────────────────────
 const DEFAULTS = [
   {
+    id: 'skool-reader',
+    name: 'Skool Reader (Clief Notes)',
+    description: 'Read-only morning digest of the Clief Notes Skool community: new posts, lessons, live calls (Melbourne time) and competitions, with the gems and anything worth acting on picked out.',
+    port: null,
+    status: 'live',
+    color: '#F472B6',
+    icon: '📬',
+    tech: ['Node.js', 'Playwright (Edge)', 'Claude CLI', 'Task Scheduler'],
+    version: '1.0',
+    updated: '2026-12-14',
+    notes: 'Script tool in 16.Vibe Coding/Claude Code/skool-reader (see README.md). Runs daily 7:15 am via Task Scheduler task "Skool Reader - Clief Notes"; by hand: double-click "Run Skool digest now.cmd". Digests: skool-reader/digests/YYYY-MM-DD.md. Own Edge profile at C:/Users/twong/.skool-reader/profile (outside OneDrive); Thomas signs in by hand once with "Sign in to Skool (first time).cmd". Never posts/likes/comments/joins; write requests are blocked.'
+  },
+  {
     id: 'context-guard',
     name: 'Context Guard (Clip Check)',
     description: 'Phone app v1 "Clip Check": add your own talks and podcast episodes, then check any clip or quote of you against them and share a card showing what you really said.',

@@ -556,6 +556,19 @@ header {
 // ─────────────────────────────────────────
 const DEFAULTS = [
   {
+    id: 'whatsapp-reader',
+    name: 'WhatsApp Reader (AI Talk)',
+    description: 'Read-only digest of Thomas\'s AI Talk WhatsApp group every 2 hours (8 am to 10 pm): what was discussed, links shared, and questions aimed at him or in his area, each with a short draft reply he can send himself.',
+    port: null,
+    status: 'live',
+    color: '#25D366',
+    icon: '💬',
+    tech: ['Node.js', 'Playwright (Edge)', 'Claude CLI', 'Task Scheduler'],
+    version: '1.0',
+    updated: '2026-12-15',
+    notes: 'Script tool in 16.Vibe Coding/Claude Code/whatsapp-reader (see README.md). Task Scheduler task "WhatsApp Reader - AI Talk" runs at 8,10,12,2,4,6,8,10. By hand: "Run WhatsApp digest now.cmd". Digests: whatsapp-reader/digests/YYYY-MM-DD.md (newest check on top) and latest.md. Own Edge profile at C:/Users/twong/.whatsapp-reader/profile (outside OneDrive); Thomas links it once with "Link WhatsApp (first time).cmd" using Link with phone number. Never opens the chat (reads WhatsApp Web\'s in-page data), so nothing is marked read; never sends, reacts or clicks.'
+  },
+  {
     id: 'skool-reader',
     name: 'Skool Reader',
     description: 'Read-only morning digests of Thomas\'s Skool communities (Clief Notes, AI Profit Boardroom): new posts, lessons, live calls (Melbourne time) and competitions, with the gems and anything worth acting on picked out.',

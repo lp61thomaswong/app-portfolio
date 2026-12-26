@@ -556,6 +556,19 @@ header {
 // ─────────────────────────────────────────
 const DEFAULTS = [
   {
+    id: 'agent-hub',
+    name: 'Agent Hub settings',
+    description: 'Choose what your AIs (Claude Code, Codex, Hermes and others) can share with each other, which models answer, and how far back they can look.',
+    port: 3465,
+    status: 'live',
+    color: '#11695A',
+    icon: '🔗',
+    tech: ['Python', 'HTML/JS', 'MCP'],
+    version: '1.1',
+    updated: '2026-12-27',
+    notes: 'In 12.AI/Agent-To-Agent (see README.md). Starts by itself at sign-in (Task Scheduler task "Agent Hub Settings"); by hand: "Open Agent Hub Settings.cmd". View only on the iPhone, at a private Tailscale address listed in the README. Links to Life OS.'
+  },
+  {
     id: 'life-os',
     name: 'Life OS',
     description: 'One front door for the whole of life: devotion, today\'s three, evening review, a next step for each of 7 life areas, bills, a capture inbox, and every app, digest, folder and Hermes routine filed by the part of life it serves.',
@@ -564,9 +577,9 @@ const DEFAULTS = [
     color: '#D9B96E',
     icon: '🧭',
     tech: ['HTML/JS', 'Node.js (no dependencies)', 'SQLite', 'Hermes', 'App Portfolio'],
-    version: '1.3',
-    updated: '2026-12-26',
-    notes: 'v1.3 collects a daily Claude Duet digest into Reading and its to-dos into the Inbox. v1.2 keeps entries in a database with edit history (Library > History) and a daily OneDrive copy. iPhone-first. In 16.Vibe Coding/Claude Code/life-os (see README.md). Starts by itself at sign-in (Task Scheduler task "Life OS"); by hand: "Start Life OS.cmd". On the iPhone: private Tailscale address, listed in the README. Runs its own small server, not npx serve. Reads this app list, .claude/launch.json, Hermes routines and digests without changing them. Entries are private, in C:/Users/twong/.life-os/life.db, copied daily to OneDrive - Thomas Wong/Life OS Backups. To file a new app under a life area, add it to appAreas in life-os/config.json.'
+    version: '1.4',
+    updated: '2026-12-27',
+    notes: 'v1.4 opens Agent Hub settings from the PC and the iPhone. v1.3 collects a daily Claude Duet digest into Reading and its to-dos into the Inbox. v1.2 keeps entries in a database with edit history (Library > History) and a daily OneDrive copy. iPhone-first. In 16.Vibe Coding/Claude Code/life-os (see README.md). Starts by itself at sign-in (Task Scheduler task "Life OS"); by hand: "Start Life OS.cmd". On the iPhone: private Tailscale address, listed in the README. Runs its own small server, not npx serve. Reads this app list, .claude/launch.json, Hermes routines and digests without changing them. Entries are private, in C:/Users/twong/.life-os/life.db, copied daily to OneDrive - Thomas Wong/Life OS Backups. To file a new app under a life area, add it to appAreas in life-os/config.json.'
   },
   {
     id: 'whatsapp-reader',

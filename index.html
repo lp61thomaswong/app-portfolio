@@ -556,6 +556,19 @@ header {
 // ─────────────────────────────────────────
 const DEFAULTS = [
   {
+    id: 'life-os',
+    name: 'Life OS',
+    description: 'One front door for the whole of life: devotion, today\'s three, evening review, a next step for each of 7 life areas, bills, a capture inbox, and every app, digest, folder and Hermes routine filed by the part of life it serves.',
+    port: 3464,
+    status: 'live',
+    color: '#D9B96E',
+    icon: '🧭',
+    tech: ['HTML/JS', 'Node.js (no dependencies)', 'Local JSON file', 'Hermes', 'App Portfolio'],
+    version: '1.0',
+    updated: '2026-12-26',
+    notes: 'In 16.Vibe Coding/Claude Code/life-os (see README.md). Start: double-click "Start Life OS.cmd" or run node life-os/server.js. Runs its own small server, not npx serve. Reads this app list, .claude/launch.json, Hermes routines and digests without changing them. Entries are private, in C:/Users/twong/.life-os/data.json with a daily backup. To file a new app under a life area, add it to appAreas in life-os/config.json.'
+  },
+  {
     id: 'whatsapp-reader',
     name: 'WhatsApp Reader (AI Talk)',
     description: 'Read-only digest of Thomas\'s AI Talk WhatsApp group every 2 hours (8 am to 10 pm): what was discussed, links shared, and questions aimed at him or in his area, each with a short draft reply he can send himself.',
